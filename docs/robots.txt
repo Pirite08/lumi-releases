@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lumi-mouse.kro.kr/sitemap.xml
