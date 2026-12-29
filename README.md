@@ -6,6 +6,8 @@
 
 **[Windows 설치 프로그램 받기](https://github.com/Pirite08/lumi-releases/releases/latest/download/Lumi.Starcat-win-Setup.exe)**　·　[포터블 ZIP 받기](https://github.com/Pirite08/lumi-releases/releases/latest/download/Lumi.Starcat-win-Portable.zip)　·　[버전별 변경 사항](https://github.com/Pirite08/lumi-releases/releases)
 
+[설치 없이 루미와 놀기](https://pirite08.github.io/lumi-releases/play/)　·　[공식 사이트](https://pirite08.github.io/lumi-releases/)　·　[설치 가이드](https://pirite08.github.io/lumi-releases/#install)
+
 Windows 10 · 11 / x64
 
 <img src="./lumi.webp" alt="루미가 포인터를 따라 걸어가 폴더를 앞발로 잡는 모습" width="330">
@@ -53,4 +55,4 @@ Windows 10 · 11 / x64
 
 루미는 [Bitan의 Cat cursor](https://www.catcursor.space/)에서 영감을 받아 만든 독립 프로젝트입니다. 야옹 효과음은 [OpenAI Sound](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex)로 생성해 편집했습니다.
 
-이 저장소는 Windows 배포 전용입니다. GitHub에서 자동으로 제공하는 `Source code` 압축 파일에는 이 안내와 개인정보 처리 안내, 미리보기가 들어 있습니다. 앱을 사용하려면 위의 설치형 또는 포터블 링크를 이용하세요.
+이 저장소는 Windows 배포와 웹 체험을 위한 공간입니다. GitHub에서 자동으로 제공하는 `Source code` 압축 파일에는 이 안내와 개인정보 처리 안내, 미리보기와 웹 체험 파일이 들어 있습니다. 앱을 사용하려면 위의 설치형 또는 포터블 링크를 이용하세요.
