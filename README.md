@@ -1,12 +1,12 @@
 <div align="center">
 
-# Lumi · 별꼬리 고양이 커서
+# 루미 커서 (Lumi) · Windows용 고양이 마우스 커서
 
 천천히 움직이면 걷고, 빠르게 움직이면 달려요. 파일을 끌 때는 두 앞발로 꼭 붙잡습니다.
 
 **[Windows 설치 프로그램 받기](https://github.com/Pirite08/lumi-releases/releases/latest/download/Lumi.Starcat-win-Setup.exe)**　·　[포터블 ZIP 받기](https://github.com/Pirite08/lumi-releases/releases/latest/download/Lumi.Starcat-win-Portable.zip)　·　[버전별 변경 사항](https://github.com/Pirite08/lumi-releases/releases)
 
-[설치 없이 루미와 놀기](https://pirite08.github.io/lumi-releases/play/)　·　[공식 사이트](https://pirite08.github.io/lumi-releases/)　·　[설치 가이드](https://pirite08.github.io/lumi-releases/#install)
+[설치 없이 루미와 놀기](https://pirite08.github.io/lumi-releases/play/)　·　[루미 커서 공식 사이트](https://pirite08.github.io/lumi-releases/)　·　[설치 가이드](https://pirite08.github.io/lumi-releases/#install)
 
 Windows 10 · 11 / x64
 
