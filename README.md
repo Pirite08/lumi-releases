@@ -6,7 +6,7 @@
 
 **[Windows 설치 프로그램 받기](https://github.com/Pirite08/lumi-releases/releases/latest/download/Lumi.Starcat-win-Setup.exe)**　·　[포터블 ZIP 받기](https://github.com/Pirite08/lumi-releases/releases/latest/download/Lumi.Starcat-win-Portable.zip)　·　[버전별 변경 사항](https://github.com/Pirite08/lumi-releases/releases)
 
-[설치 없이 루미와 놀기](https://pirite08.github.io/lumi-releases/play/)　·　[루미 커서 공식 사이트](https://pirite08.github.io/lumi-releases/)　·　[설치 가이드](https://pirite08.github.io/lumi-releases/#install)
+[루미 커서 공식 사이트](https://lumi-mouse.kro.kr/)　·　[설치 없이 루미와 놀기](https://lumi-mouse.kro.kr/play/)　·　[다운로드와 설치](https://lumi-mouse.kro.kr/download/)　·　[사용법과 단축키](https://lumi-mouse.kro.kr/guide/)
 
 Windows 10 · 11 / x64
 
